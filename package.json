@@ -1,0 +1,18 @@
+{
+  "name": "moisissure-cornel",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Moisissure procédurale dans une boîte de Cornell, en temps réel (Three.js WebGPU / TSL), à partir d'un champ de croissance exporté de Blender Geometry Nodes.",
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "dev": "node build.mjs --serve",
+    "build:artifact": "node build.mjs --artifact"
+  },
+  "dependencies": {
+    "three": "0.187.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2"
+  }
+}
